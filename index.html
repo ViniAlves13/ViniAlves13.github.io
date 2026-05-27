@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio Técnico | Vinícius Aoki Alves</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-soft: #111827;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+      --border: rgba(148, 163, 184, 0.25);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, var(--bg), #020617);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(15, 23, 42, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+    }
+
+    .logo {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.2px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      min-height: 76vh;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+      padding: 64px 0;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 14px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.08);
+      margin-bottom: 18px;
+      font-size: 0.9rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      line-height: 1.08;
+      margin-bottom: 14px;
+      letter-spacing: -1px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.25rem;
+      color: var(--accent);
+      margin-bottom: 18px;
+      font-weight: 700;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 720px;
+      margin-bottom: 28px;
+    }
+
+    .buttons,
+    .project-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn,
+    .project-link {
+      padding: 12px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      font-weight: 700;
+      transition: 0.25s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn.primary,
+    .project-link.primary {
+      background: var(--accent);
+      color: #020617;
+      border-color: var(--accent);
+    }
+
+    .btn.secondary,
+    .project-link.secondary {
+      background: transparent;
+      color: var(--text);
+    }
+
+    .btn:hover,
+    .project-link:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(56, 189, 248, 0.16);
+    }
+
+    .profile-card {
+      background: rgba(30, 41, 59, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+    }
+
+    .profile-card h2 {
+      margin-bottom: 12px;
+      color: var(--accent);
+      font-size: 1.25rem;
+    }
+
+    .profile-card ul {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      color: var(--muted);
+    }
+
+    .profile-card li::before {
+      content: "▹";
+      color: var(--accent-2);
+      margin-right: 8px;
+    }
+
+    section {
+      padding: 66px 0;
+    }
+
+    .section-title {
+      font-size: 1.85rem;
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      color: var(--muted);
+      max-width: 820px;
+      margin-bottom: 32px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(30, 41, 59, 0.78);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      transition: 0.25s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(56, 189, 248, 0.6);
+    }
+
+    .card h3 {
+      color: var(--accent);
+      margin-bottom: 10px;
+      font-size: 1.18rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0;
+    }
+
+    .tag {
+      font-size: 0.8rem;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: #bae6fd;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .about-box {
+      background: rgba(30, 41, 59, 0.78);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+    }
+
+    .about-box h3 {
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .about-box p {
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .skills-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      color: var(--muted);
+    }
+
+    .skill-item {
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 18px;
+    }
+
+    .timeline-item {
+      border-left: 3px solid var(--accent);
+      padding-left: 18px;
+    }
+
+    .timeline-item h3 {
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .timeline-item p {
+      color: var(--muted);
+    }
+
+    footer {
+      padding: 28px 0;
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    footer a {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    @media (max-width: 900px) {
+      .hero,
+      .about {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+      }
+
+      .grid,
+      .skills-list {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 48px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#inicio" class="logo">Vinícius Aoki Alves</a>
+        <div class="nav-links">
+          <a href="#sobre">Sobre</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#habilidades">Habilidades</a>
+          <a href="#formacao">Formação</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero" id="inicio">
+      <div>
+        <span class="badge">Node.js • React • PostgreSQL • MongoDB • Redis • Python • Segurança</span>
+        <h1>Vinícius Yoshimitsu Aoki Alves</h1>
+        <div class="hero-subtitle">Desenvolvimento fullstack, dados e segurança aplicada</div>
+        <p>
+          Portfólio técnico com projetos em aplicações web, APIs, banco de dados, ciência de dados,
+          automação em Python e segurança de redes. Tenho formação técnica em Desenvolvimento de Sistemas
+          pelo IFPA, estou cursando Sistemas de Informação na UFRA e possuo experiência em sistemas web
+          institucionais.
+        </p>
+        <div class="buttons">
+          <a href="https://github.com/ViniAlves13" class="btn primary" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/vinialves13/" class="btn secondary" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="#projetos" class="btn secondary">Ver projetos</a>
+        </div>
+      </div>
+
+      <aside class="profile-card">
+        <h2>Resumo técnico</h2>
+        <ul>
+          <li>Técnico em Desenvolvimento de Sistemas pelo IFPA</li>
+          <li>Graduando em Sistemas de Informação pela UFRA</li>
+          <li>Atuação com Node.js, React, APIs REST e bancos de dados</li>
+          <li>Experiência com PostgreSQL, MongoDB e Redis para cache</li>
+          <li>Base em redes, Linux, Windows, Wireshark e segurança cibernética</li>
+          <li>Interesse em DevSecOps, análise de ameaças e desenvolvimento seguro</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="container" id="sobre">
+      <h2 class="section-title">Perfil profissional</h2>
+      <p class="section-subtitle">
+        Desenvolvedor fullstack em formação superior, com base técnica em desenvolvimento de sistemas,
+        experiência prática em ambiente institucional e projetos próprios voltados a sistemas web,
+        segurança, automação e ciência de dados.
+      </p>
+
+      <div class="about">
+        <div class="about-box">
+          <h3>Desenvolvimento</h3>
+          <p>
+            Experiência com aplicações web usando Node.js e React, criação de APIs, integração entre
+            frontend e backend, autenticação, consumo de serviços, modelagem e manipulação de dados.
+          </p>
+          <p>
+            Tenho contato com PostgreSQL, MongoDB e Redis, além de práticas de organização de projeto,
+            versionamento com Git/GitHub e documentação técnica.
+          </p>
+        </div>
+
+        <div class="about-box">
+          <h3>Segurança e infraestrutura</h3>
+          <p>
+            Estudos e práticas em redes de computadores, análise de tráfego com Wireshark, Linux, Windows,
+            noções de firewall, defesa de rede, análise de ameaças e fundamentos de segurança cibernética.
+          </p>
+          <p>
+            Também desenvolvo projetos que conectam programação e segurança, como scanner de portas,
+            análise de golpes digitais e sistemas com foco em validação, controle e risco.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="projetos">
+      <h2 class="section-title">Projetos técnicos</h2>
+      <p class="section-subtitle">
+        Projetos publicados no GitHub, organizados para demonstrar backend, frontend, banco de dados,
+        automação, segurança e ciência de dados.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Scanner de Portas</h3>
+          <p>
+            Scanner TCP em Python para redes próprias ou explicitamente autorizadas. O projeto trabalha
+            com varredura TCP connect, captura controlada de banners, perfis de execução e validações
+            para reduzir uso acidental fora do escopo autorizado.
+          </p>
+          <p>
+            A estrutura inclui CLI, saída em tabela, execução assíncrona, exportação em JSON/CSV e testes automatizados.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Asyncio</span>
+            <span class="tag">Typer</span>
+            <span class="tag">Rich</span>
+            <span class="tag">Pytest</span>
+            <span class="tag">Segurança de Redes</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/ViniAlves13/Scanner-de-Portas" class="project-link primary" target="_blank" rel="noopener noreferrer">Repositório</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Sistema de Gerenciamento de Produtos</h3>
+          <p>
+            Aplicação web de gerenciamento de produtos com separação entre backend e frontend. O projeto
+            utiliza Node.js com Express no backend e React com Vite no frontend, além de recursos como
+            autenticação, rotas, consumo de API e organização em camadas.
+          </p>
+          <p>
+            O repositório possui estrutura com backend e frontend separados, além de deploy publicado via Vercel.
+          </p>
+          <div class="tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
+            <span class="tag">React</span>
+            <span class="tag">Vite</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">JWT</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/ViniAlves13/sistema-gerenciamento" class="project-link primary" target="_blank" rel="noopener noreferrer">Repositório</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Projeto GestorWeb — Clone Acadêmico</h3>
+          <p>
+            Projeto acadêmico inspirado no layout do GestorWeb da PMPA. Não utiliza código, dados ou regras
+            do sistema real; o objetivo é estudar interface, fluxo de navegação, autenticação e organização
+            de uma aplicação administrativa.
+          </p>
+          <p>
+            A aplicação usa React com Vite no frontend e Node.js com MongoDB no backend, incluindo contas
+            de teste, seed de usuários e níveis de acesso para simulação.
+          </p>
+          <div class="tags">
+            <span class="tag">React</span>
+            <span class="tag">Vite</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Controle de Acesso</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/ViniAlves13/ProjetoGestorWeb" class="project-link primary" target="_blank" rel="noopener noreferrer">Repositório</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Análise de Golpes Digitais</h3>
+          <p>
+            Projeto de ciência de dados para apoiar a avaliação de mensagens, e-mails ou contatos suspeitos.
+            A aplicação classifica risco de fraude, combina análise textual com score contextual e apresenta
+            recomendações ao usuário.
+          </p>
+          <p>
+            O pipeline utiliza Streamlit, pandas, scikit-learn, TF-IDF, modelos de classificação, artefatos
+            treinados, relatórios técnicos e estrutura de dados para análise exploratória.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">TF-IDF</span>
+            <span class="tag">Machine Learning</span>
+          </div>
+          <div class="project-actions">
+            <a href="https://github.com/ViniAlves13/ProjetoCienciaDados" class="project-link primary" target="_blank" rel="noopener noreferrer">Repositório</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="habilidades">
+      <h2 class="section-title">Habilidades técnicas</h2>
+      <p class="section-subtitle">
+        Conjunto de tecnologias e fundamentos presentes na formação, experiência prática e projetos publicados.
+      </p>
+
+      <div class="skills-list">
+        <div class="skill-item">Frontend: React, Vite, JavaScript, HTML, CSS e consumo de APIs</div>
+        <div class="skill-item">Backend: Node.js, Express, APIs REST, autenticação e organização de rotas</div>
+        <div class="skill-item">Banco de dados: PostgreSQL, MongoDB, SQL, modelagem e manipulação de dados</div>
+        <div class="skill-item">Cache e desempenho: Redis, otimização de consultas e melhoria de resposta</div>
+        <div class="skill-item">Python: automação, scripts, CLI, análise de dados e aplicações Streamlit</div>
+        <div class="skill-item">Ciência de dados: pandas, scikit-learn, TF-IDF, classificação e métricas</div>
+        <div class="skill-item">Segurança: Wireshark, redes, firewall, defesa de rede e análise de ameaças</div>
+        <div class="skill-item">Ferramentas: Git, GitHub, Linux, Windows, documentação e testes automatizados</div>
+      </div>
+    </section>
+
+    <section class="container" id="formacao">
+      <h2 class="section-title">Formação, experiência e capacitações</h2>
+      <p class="section-subtitle">
+        Base acadêmica, experiência institucional e cursos complementares em desenvolvimento, redes e segurança.
+      </p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>Técnico em Desenvolvimento de Sistemas — IFPA</h3>
+          <p>Curso técnico concluído, com base em lógica de programação, desenvolvimento de software, banco de dados, sistemas web e análise de requisitos.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Bacharelado em Sistemas de Informação — UFRA</h3>
+          <p>Graduação em andamento, com foco em desenvolvimento de sistemas, banco de dados, redes, engenharia de software, gestão da informação e aplicação da tecnologia em problemas reais.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Experiência institucional — GestorWeb PMPA</h3>
+          <p>Experiência no sistema principal da Polícia Militar do Estado do Pará, com atuação em ambiente web que utiliza Node.js, React, PostgreSQL, MongoDB e Redis para cache.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Estágio — Escola Superior da Defensoria Pública do Estado do Pará</h3>
+          <p>Atuação em suporte computacional a eventos, cursos de capacitação e preparação, além de participação no desenvolvimento do site principal da escola.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Cursos e capacitações em segurança</h3>
+          <p>Segurança de Endpoint pelo IME, Introdução à Segurança Cibernética pela Cisco Networking Academy, Santander Bootcamp Cibersegurança pela DIO e Junior Cybersecurity Analyst Career Path pela Cisco Networking Academy.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        © 2026 Vinícius Aoki Alves •
+        <a href="https://github.com/ViniAlves13" target="_blank" rel="noopener noreferrer">GitHub</a> •
+        <a href="https://www.linkedin.com/in/vinialves13/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
