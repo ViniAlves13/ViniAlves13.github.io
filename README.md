@@ -1,6 +1,6 @@
 # Portfólio — Vinícius Aoki Alves
 
-Site pessoal em português com apresentação, quatro projetos, atuação em AppSec, habilidades, trajetória, cursos e contato pelo LinkedIn. Compatível com GitHub Pages, sem build ou dependências de produção.
+Site pessoal em português com apresentação, quatro projetos, atuação em AppSec, habilidades, formação acadêmica, experiências institucionais e cursos e contato pelo LinkedIn. Compatível com GitHub Pages, sem build ou dependências de produção.
 
 ## Executar localmente
 
@@ -28,3 +28,5 @@ Confira os quatro projetos sem filtros, cada categoria, a combinação de busca 
 Os arquivos podem ser publicados diretamente no GitHub Pages a partir da raiz do repositório, conforme a configuração do serviço. As interações executam no navegador; não há painel administrativo, autenticação ou banco de dados. Alterar o conteúdo exige editar os arquivos e publicar uma nova versão.
 
 As seis formações adicionadas a partir da lista fornecida pelo autor são identificadas como concluídas. Os quatro cursos já presentes anteriormente mantêm a apresentação sem status, pois a conclusão não foi confirmada. O curso de boas-vindas de Desenvolvimento Seguro não é apresentado como conclusão da carreira inteira. Instituições e links de certificados só devem ser incluídos quando fornecidos.
+
+A formação acadêmica tem apresentação própria: técnico pelo IFPA (2019–2023, concluído) e bacharelado na UFRA (desde 2023, previsão de conclusão em 2027). A PMPA é descrita como atuação em desenvolvimento fullstack com vínculo de voluntário civil, desde março de 2026. A experiência na Defensoria é apresentada como estágio (2024–2025). Preserve a distinção entre o trabalho institucional no GestorWeb e o clone acadêmico.

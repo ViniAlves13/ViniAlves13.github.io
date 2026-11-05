@@ -18,7 +18,7 @@
 
   const menuToggle = document.querySelector('.menu-toggle');
   const navigation = document.querySelector('.nav-links');
-  const mobile = window.matchMedia('(max-width: 900px)');
+  const mobile = window.matchMedia('(max-width: 1050px)');
   function closeMenu() {
     navigation.classList.remove('is-open');
     menuToggle.setAttribute('aria-expanded', 'false');
@@ -75,7 +75,7 @@
         observer.unobserve(entry.target);
       });
     }, { threshold: 0.08 });
-    document.querySelectorAll('main > section:not(.hero) > .eyebrow, .section-title, .section-subtitle, .about-box, .appsec-card, .card, .skills-list, .timeline-item, .course-card').forEach((element) => observer.observe(element));
+    document.querySelectorAll('main > section:not(.hero) > .eyebrow, .section-title, .section-subtitle, .about-box, .appsec-card, .card, .skills-list, .education-card, .experience-card, .course-card').forEach((element) => observer.observe(element));
   }
 
   const cards = [...document.querySelectorAll('#project-grid .card')];
