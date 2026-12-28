@@ -7,3 +7,4 @@
   }
   document.documentElement.dataset.theme = theme;
 })();
+

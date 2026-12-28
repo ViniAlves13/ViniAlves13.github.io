@@ -6,7 +6,7 @@
     const dark = root.dataset.theme === 'dark';
     themeToggle.textContent = dark ? 'Tema claro' : 'Tema escuro';
     themeToggle.setAttribute('aria-label', dark ? 'Ativar tema claro' : 'Ativar tema escuro');
-    themeColor.content = dark ? '#171c19' : '#f6f5f1';
+    themeColor.content = dark ? '#0c1422' : '#f4f7fa';
   }
   syncTheme();
   themeToggle.hidden = false;
@@ -59,13 +59,10 @@
     if (motionPreference.matches) activeAnimations.forEach((animation) => animation.cancel());
   });
   const entranceFrames = [
-    { opacity: 0, transform: 'translateY(24px)' },
+    { opacity: 0, transform: 'translateY(12px)' },
     { opacity: 1, transform: 'translateY(0)' },
   ];
-  const entranceOptions = { duration: 650, easing: 'cubic-bezier(.2,.7,.2,1)' };
-  document.querySelectorAll('.hero > *').forEach((element, index) => {
-    animateElement(element, entranceFrames, { ...entranceOptions, delay: index * 100, fill: 'backwards' });
-  });
+  const entranceOptions = { duration: 450, easing: 'cubic-bezier(.2,.7,.2,1)' };
   // Content stays visible by default, including with JS disabled or unsupported APIs.
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
@@ -156,3 +153,4 @@
   window.addEventListener('resize', updateNavigation);
   updateNavigation();
 })();
+

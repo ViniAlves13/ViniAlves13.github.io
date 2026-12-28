@@ -3,10 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfólio Técnico | Vinícius Aoki Alves</title>
+  <title>Vinícius Aoki Alves | Full Stack & AppSec</title>
   <meta name="description" content="Portfólio de Vinícius Aoki Alves: desenvolvimento fullstack, AppSec e automação com Python. Conheça meus projetos e minha trajetória." />
   <meta name="color-scheme" content="light dark" />
-  <meta name="theme-color" content="#f6f5f1" />
+  <meta name="theme-color" content="#f4f7fa" />
+  <meta property="og:title" content="Vinícius Aoki Alves | Desenvolvimento Full Stack & AppSec" />
+  <meta property="og:description" content="Projetos, experiência em desenvolvimento de software e estudos de segurança de aplicações." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vinialves13.github.io/" />
+  <link rel="canonical" href="https://vinialves13.github.io/" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <script src="assets/theme.js"></script>
   <link rel="stylesheet" href="assets/styles.css" />
   <script src="assets/app.js" defer></script>
@@ -15,14 +21,14 @@
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header>
     <nav class="container navigation" aria-label="Navegação principal">
-      <a href="#inicio" class="logo" aria-label="Vinícius Aoki Alves, início">va<span aria-hidden="true">.</span></a>
+      <a href="#inicio" class="logo" aria-label="Vinícius Yoshimitsu Aoki Alves, início">VY<span aria-hidden="true">.</span></a>
       <div class="nav-links" id="navigation-links">
         <a href="#sobre">Sobre</a>
-        <a href="#appsec">AppSec</a>
         <a href="#projetos">Projetos</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#appsec">AppSec</a>
         <a href="#habilidades">Habilidades</a>
         <a href="#formacao">Formação</a>
-        <a href="#experiencia">Experiência</a>
         <a href="#cursos">Cursos</a>
       </div>
       <div class="nav-actions">
@@ -38,13 +44,13 @@
       <div>
         <span class="eyebrow"><span class="status-dot" aria-hidden="true"></span> DESENVOLVIMENTO · APPSEC · AUTOMAÇÃO</span>
         <p class="hero-intro">Olá, sou Vinícius Aoki Alves.</p>
-        <h1>A jornada de mil léguas<br /><span>começa com um passo.</span></h1>
-        <div class="hero-subtitle">Desenvolvimento fullstack, AppSec e automação com Python.</div>
+        <h1>Desenvolvimento <span>Full Stack.</span><br />Segurança desde o código.</h1>
+        <div class="hero-subtitle">Aplicações web, APIs e automação com uma visão de desenvolvimento seguro.</div>
         <p>
           Sou desenvolvedor fullstack, técnico pelo Instituto Federal do Pará e graduando em
           Sistemas de Informação na Universidade Federal Rural da Amazônia. Atuo no desenvolvimento
-          e na manutenção de sistemas da PMPA como voluntário civil, com experiência em aplicações web,
-          APIs e práticas de AppSec.
+          e na manutenção de sistemas institucionais da PMPA como voluntário civil.
+          Estudo segurança de aplicações e aplico boas práticas na construção de software.
         </p>
         <div class="buttons">
           <a href="#projetos" class="btn primary">Explorar projetos <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M6 18h12V6" /></svg></a>
@@ -55,9 +61,10 @@
 
       <aside class="profile-card" aria-label="Áreas de atuação">
         <div class="profile-top"><span>MEU UNIVERSO</span><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></div>
-        <div class="code-art" aria-hidden="true">&lt;<span>va</span> /&gt;</div>
+        <div class="code-art" aria-hidden="true"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span>
+          <div class="terminal-code"><span class="code-muted">// engineering mindset</span><br /><span class="code-key">const</span> approach = {<br />&nbsp; build: <span class="code-string">"full stack"</span>,<br />&nbsp; secure: <span class="code-string">"by design"</span>,<br />&nbsp; learn: <span class="code-key">true</span><br />};</div></div>
         <p class="profile-name">Vinícius Yoshimitsu<br />Aoki Alves</p>
-        <p class="profile-caption">Desenvolvimento de sistemas.<br />Segurança aplicada. Formação federal.</p>
+        <p class="profile-caption">Desenvolvedor Full Stack · Belém, PA<br />Foco em AppSec e automação.</p>
         <div class="profile-stack"><span>Fullstack</span><span>Python & automação</span><span>AppSec</span></div>
         <div class="profile-bottom"><span>IFPA · TÉCNICO CONCLUÍDO</span><span>UFRA · BACHARELADO EM CURSO</span></div>
       </aside>
@@ -65,7 +72,7 @@
 
     <section class="container" id="sobre">
       <p class="eyebrow">01 / SOBRE MIM</p>
-      <h2 class="section-title">Código, curiosidade<br />e aprendizado contínuo.</h2>
+      <h2 class="section-title">Construir, evoluir e proteger.</h2>
       <p class="section-subtitle">
         Minha experiência reúne desenvolvimento fullstack em sistemas institucionais, manutenção de aplicações
         existentes, integração de serviços e segurança aplicada ao código. A formação no IFPA e na UFRA
@@ -94,50 +101,17 @@
             Aprofundo minha formação em AppSec e segurança de APIs.
           </p>
           <p>
-            Também utilizo Python em automações e procedimentos de pesquisa acadêmica, com scripts
-            de triagem e tratamento preliminar de registros textuais acompanhados de testes.
+            Também utilizo Python em automações, scripts de triagem e tratamento de dados acompanhados de testes.
           </p>
         </div>
       </div>
     </section>
 
-    <section class="container appsec-section" id="appsec" aria-labelledby="appsec-title">
-      <p class="eyebrow">02 / SEGURANÇA DE APLICAÇÕES</p>
-      <div class="appsec-heading">
-        <div>
-          <h2 class="section-title" id="appsec-title">Segurança também<br />se constrói no código<span class="accent">.</span></h2>
-          <p class="section-subtitle">Atuo com revisão e manutenção de código para reduzir riscos de ataques comuns na web. Também atualizo versões e dependências para mitigar vulnerabilidades recém-descobertas e manter as aplicações mais seguras.</p>
-        </div>
-        <div class="appsec-mark" aria-hidden="true"><span>&lt; / &gt;</span><span>APP / SEC</span></div>
-      </div>
-      <div class="appsec-grid">
-        <article class="appsec-card">
-          <span class="detail-index" aria-hidden="true">01 /</span>
-          <h3>Revisão & manutenção de código</h3>
-          <p>Revisão de autenticação, autorização, validação de entradas e proteção de uploads, com manutenção de código e testes de regressão para verificar as alterações.</p>
-          <span class="focus-label">CÓDIGO · CORREÇÕES · MANUTENÇÃO</span>
-        </article>
-        <article class="appsec-card">
-          <span class="detail-index" aria-hidden="true">02 /</span>
-          <h3>Proteção contra ataques web</h3>
-          <p>Cuidados com autenticação, validação e controle de acesso para reduzir a exposição a ataques comuns na web, com base em estudos de AppSec e OWASP Top 10.</p>
-          <span class="focus-label">APPSEC · OWASP TOP 10</span>
-        </article>
-        <article class="appsec-card">
-          <span class="detail-index" aria-hidden="true">03 /</span>
-          <h3>Versões & vulnerabilidades</h3>
-          <p>Atualização de versões e dependências como parte da manutenção de segurança, incorporando correções para mitigar vulnerabilidades recém-descobertas.</p>
-          <a class="inline-link" href="#cursos">Conhecer minha formação <span aria-hidden="true">→</span></a>
-        </article>
-      </div>
-    </section>
-
     <section class="container" id="projetos">
-      <p class="eyebrow">03 / TRABALHOS SELECIONADOS</p>
-      <h2 class="section-title">Ideias na prática<span class="accent">.</span></h2>
+      <p class="eyebrow">02 / TRABALHOS SELECIONADOS</p>
+      <h2 class="section-title">Projetos selecionados<span class="accent">.</span></h2>
       <p class="section-subtitle">
-        Projetos publicados no GitHub, organizados para demonstrar backend, frontend, banco de dados,
-        automação com Python e segurança.
+        Projetos públicos e um estudo de caso em desenvolvimento que demonstram engenharia de software, automação e segurança. As imagens são prévias ilustrativas, não capturas de ambientes reais.
       </p>
 
       <div class="project-tools" hidden>
@@ -151,8 +125,23 @@
       </div>
       <p id="project-count" class="project-count" role="status" aria-live="polite" aria-atomic="true" hidden></p>
       <div class="grid" id="project-grid">
+        <article class="card featured" data-categories="fullstack seguranca">
+          <figure class="project-visual visual-featured"><img src="assets/projects/aoki.svg" width="800" height="420" loading="lazy" decoding="async" alt="Ilustração de um site de advocacia com navegação e seção de publicações" /><figcaption>Prévia ilustrativa</figcaption></figure>
+          <div class="project-body">
+            <div class="project-meta"><p class="project-category">Aplicação web institucional</p><span class="badge">Em desenvolvimento</span></div>
+            <h3>Site institucional Aoki Advocacia</h3>
+            <p>Desenvolvimento de um site responsivo com gestão editorial, publicações, conquistas e formulário de contato, separando a interface pública do painel administrativo.</p>
+            <ul class="case-points">
+              <li>Autenticação multifator e controle de acesso administrativo.</li>
+              <li>Validação de entrada, proteção contra abuso e auditoria de ações.</li>
+              <li>Testes automatizados com dados fictícios e armazenamento de imagens separado do banco.</li>
+            </ul>
+            <div class="tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Express</span><span class="tag">Prisma</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span></div>
+            <p class="project-note">Projeto privado. Publicação e validações de produção ainda pendentes.</p>
+          </div>
+        </article>
         <article class="card" data-categories="seguranca automacao">
-          <div class="project-visual visual-security" aria-hidden="true"><span class="visual-label">TCP / CONNECT</span><span class="visual-art">[ : ]</span><span class="visual-index">01 /</span></div>
+          <figure class="project-visual visual-security"><img src="assets/projects/scanner.svg" width="800" height="420" loading="lazy" decoding="async" alt="Ilustração de um terminal de scanner de portas com dados fictícios" /><figcaption>Prévia ilustrativa</figcaption></figure>
           <div class="project-body">
           <p class="project-category">Segurança de redes</p>
           <h3>Scanner de Portas</h3>
@@ -179,7 +168,7 @@
         </article>
 
         <article class="card" data-categories="fullstack">
-          <div class="project-visual visual-web" aria-hidden="true"><span class="visual-label">PRODUCT / MANAGER</span><span class="visual-art">{ / }</span><span class="visual-index">02 /</span></div>
+          <figure class="project-visual visual-web"><img src="assets/projects/produtos.svg" width="800" height="420" loading="lazy" decoding="async" alt="Ilustração de interface de gestão de produtos" /><figcaption>Prévia ilustrativa</figcaption></figure>
           <div class="project-body">
           <p class="project-category">Aplicação fullstack</p>
           <h3>Sistema de Gerenciamento de Produtos</h3>
@@ -189,7 +178,7 @@
             autenticação, rotas, consumo de API e organização em camadas.
           </p>
           <p>
-            O repositório possui estrutura com backend e frontend separados, além de deploy publicado via Vercel.
+            O repositório possui estrutura com backend e frontend separados.
           </p>
           <div class="tags">
             <span class="tag">Node.js</span>
@@ -206,7 +195,7 @@
         </article>
 
         <article class="card" data-categories="fullstack">
-          <div class="project-visual visual-access" aria-hidden="true"><span class="visual-label">ACCESS / CONTROL</span><span class="visual-art">&lt; / &gt;</span><span class="visual-index">03 /</span></div>
+          <figure class="project-visual visual-access"><img src="assets/projects/gestor.svg" width="800" height="420" loading="lazy" decoding="async" alt="Ilustração do protótipo acadêmico de gestão de pessoas com dados fictícios" /><figcaption>Prévia ilustrativa</figcaption></figure>
           <div class="project-body">
           <p class="project-category">Estudo acadêmico</p>
           <h3>Projeto GestorWeb — Clone Acadêmico</h3>
@@ -234,7 +223,7 @@
         </article>
 
         <article class="card" data-categories="seguranca">
-          <div class="project-visual visual-data" aria-hidden="true"><span class="visual-label">TEXT / INTELLIGENCE</span><span class="visual-art">··∿</span><span class="visual-index">04 /</span></div>
+          <figure class="project-visual visual-data"><img src="assets/projects/fraudes.svg" width="800" height="420" loading="lazy" decoding="async" alt="Ilustração da interface de análise de mensagens suspeitas" /><figcaption>Prévia ilustrativa</figcaption></figure>
           <div class="project-body">
           <p class="project-category">Segurança aplicada</p>
           <h3>Análise de Golpes Digitais</h3>
@@ -264,63 +253,8 @@
       <p class="empty-state" id="empty-state" hidden>Nenhum projeto encontrado. Tente outra tecnologia ou selecione “Todos”.</p>
     </section>
 
-    <section class="container" id="habilidades">
-      <p class="eyebrow">04 / FERRAMENTAS & FUNDAMENTOS</p>
-      <h2 class="section-title">Minha caixa de ferramentas<span class="accent">.</span></h2>
-      <p class="section-subtitle">
-        Conjunto de tecnologias e fundamentos presentes na formação, experiência prática e projetos publicados.
-      </p>
-
-      <div class="skills-list">
-        <div class="skill-item">Frontend: React, Angular, TypeScript, JavaScript, Vite, HTML, CSS e consumo de APIs</div>
-        <div class="skill-item">Backend: Node.js, Express, Python, FastAPI, APIs REST e integração de serviços</div>
-        <div class="skill-item">Banco de dados: PostgreSQL, MariaDB, MongoDB, SQL e integração com persistência de dados</div>
-        <div class="skill-item">Cache e consultas: Redis, consultas SQL, filtros e paginação em banco</div>
-        <div class="skill-item">Python: scripts, CLI, aplicações Streamlit e integração de ferramentas</div>
-        <div class="skill-item">Automação: scripts de triagem e tratamento preliminar de registros, Asyncio e ferramentas de linha de comando</div>
-        <div class="skill-item skill-appsec"><strong>AppSec:</strong> revisão e manutenção de código, proteção contra ataques web e atualização de versões para mitigar vulnerabilidades</div>
-        <div class="skill-item">Segurança: Wireshark, redes, firewall, defesa de rede e análise de ameaças</div>
-        <div class="skill-item">Qualidade e entrega: Git, Docker, Linux, testes funcionais e de regressão, documentação e apoio a usuários</div>
-      </div>
-    </section>
-
-    <section class="container education-section" id="formacao" aria-labelledby="education-title">
-      <p class="eyebrow">05 / FORMAÇÃO ACADÊMICA</p>
-      <div class="career-heading">
-        <h2 class="section-title" id="education-title">Formação federal.<br />Base para construir<span class="accent">.</span></h2>
-        <p class="section-subtitle">Formação técnica concluída no Instituto Federal do Pará e bacharelado em andamento na Universidade Federal Rural da Amazônia.</p>
-      </div>
-      <div class="education-grid">
-        <article class="education-card education-current">
-          <div class="education-top"><span class="degree-level">GRADUAÇÃO · BACHARELADO</span><span class="academic-status">Em andamento</span></div>
-          <div class="institution-monogram" aria-hidden="true">UFRA<span>UNIVERSIDADE FEDERAL</span></div>
-          <p class="institution-name">Universidade Federal Rural da Amazônia</p>
-          <h3>Bacharelado em<br />Sistemas de Informação</h3>
-          <p class="academic-period">Desde 2023 <span aria-hidden="true">/</span> Conclusão prevista: 2027</p>
-          <p class="academic-description">Formação superior em desenvolvimento de sistemas, engenharia de software, bancos de dados e redes, conectada à experiência prática em sistemas institucionais.</p>
-          <div class="research-highlight">
-            <span class="degree-level">PESQUISA / TCC EM DESENVOLVIMENTO</span>
-            <h4>Engenharia social em ciberfraudes digitais</h4>
-            <p>Procedimentos de organização de registros textuais e critérios de anotação humana de estratégias de persuasão, com automação em Python e aplicação web de apoio.</p>
-          </div>
-        </article>
-        <article class="education-card">
-          <div class="education-top"><span class="degree-level">FORMAÇÃO TÉCNICA</span><span class="academic-status completed">Concluído</span></div>
-          <div class="institution-monogram" aria-hidden="true">IFPA<span>INSTITUTO FEDERAL</span></div>
-          <p class="institution-name">Instituto Federal do Pará</p>
-          <h3>Técnico em<br />Desenvolvimento de Sistemas</h3>
-          <p class="academic-period">2019–2023 <span aria-hidden="true">/</span> Formação concluída em 2023</p>
-          <p class="academic-description">Formação profissional em lógica de programação, desenvolvimento de software, sistemas web, bancos de dados e análise de requisitos.</p>
-          <div class="academic-foundation">
-            <span class="degree-level">FUNDAMENTOS QUE LEVO À PRÁTICA</span>
-            <p>Programação, construção de sistemas e compreensão de problemas para transformar necessidades em software.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <section class="container experience-section" id="experiencia" aria-labelledby="experience-title">
-      <p class="eyebrow">06 / EXPERIÊNCIA PROFISSIONAL</p>
+      <p class="eyebrow">03 / EXPERIÊNCIA PROFISSIONAL</p>
       <div class="career-heading">
         <h2 class="section-title" id="experience-title">Desenvolvimento real.<br />Responsabilidade na prática<span class="accent">.</span></h2>
         <p class="section-subtitle">Contribuições em sistemas institucionais, do levantamento de necessidades à implementação, manutenção, testes e apoio à entrega.</p>
@@ -336,9 +270,9 @@
           <p class="experience-role">Desenvolvimento fullstack & manutenção de sistemas</p>
           <p>Atuo na evolução de sistemas institucionais, desenvolvendo interfaces, integrando APIs e bancos de dados e mantendo funcionalidades existentes. O trabalho envolve regras de negócio, testes, documentação e práticas de segurança de aplicações.</p>
           <div class="contribution-grid">
-            <div><h4>GestorWeb & integrações</h4><p>Manutenção de interfaces, integração frontend–backend, diagnóstico de falhas e documentação de serviços existentes.</p></div>
-            <div><h4>SISBEL</h4><p>Implementação de consultas com autenticação, filtros, paginação em banco, validação de parâmetros e tratamento de falhas.</p></div>
-            <div><h4>Prontuário PMPA</h4><p>Evolução de fluxos documentais, versionamento, histórico e auditoria, além de revisão de controles de acesso e testes de regressão.</p></div>
+            <div><h4>Modernização de interfaces</h4><p>Atualização de componentes, formulários, modais, tabelas e painéis responsivos, preservando regras de negócio e permissões.</p></div>
+            <div><h4>Integrações e manutenção</h4><p>Desenvolvimento de interfaces e APIs, análise de falhas, testes e documentação de fluxos existentes.</p></div>
+            <div><h4>Desenvolvimento seguro</h4><p>Revisão de controles de acesso e práticas de proteção de aplicações, com testes de regressão em escopos delimitados.</p></div>
           </div>
           <div class="experience-stack" aria-label="Tecnologias utilizadas em diferentes frentes"><span>React · Angular · TypeScript</span><span>Node.js · Express · FastAPI</span><span>SQL · PostgreSQL · MariaDB · MongoDB</span><span>Redis · Docker · Git</span></div>
           <p class="experience-scope">Tecnologias utilizadas em diferentes sistemas e frentes de trabalho.</p>
@@ -363,6 +297,89 @@
         </div>
       </article>
     </section>
+
+    <section class="container appsec-section" id="appsec" aria-labelledby="appsec-title">
+      <p class="eyebrow">04 / SEGURANÇA DE APLICAÇÕES</p>
+      <div class="appsec-heading">
+        <div>
+          <h2 class="section-title" id="appsec-title">Segurança também<br />se constrói no código<span class="accent">.</span></h2>
+          <p class="section-subtitle">Minha abordagem combina desenvolvimento seguro, revisão de código e validação por testes. Estou aprofundando os estudos de AppSec com referências OWASP e laboratórios controlados, sem confundir prática de estudo com experiência formal de especialista.</p>
+        </div>
+        <div class="appsec-mark" aria-hidden="true"><span>&lt; / &gt;</span><span>APP / SEC</span></div>
+      </div>
+      <div class="appsec-grid">
+        <article class="appsec-card">
+          <span class="detail-index" aria-hidden="true">01 /</span>
+          <h3>Revisão & manutenção de código</h3>
+          <p>Revisão de autenticação, autorização, validação de entradas e proteção de uploads, com manutenção de código e testes de regressão para verificar as alterações.</p>
+          <span class="focus-label">CÓDIGO · CORREÇÕES · MANUTENÇÃO</span>
+        </article>
+        <article class="appsec-card">
+          <span class="detail-index" aria-hidden="true">02 /</span>
+          <h3>Proteção contra ataques web</h3>
+          <p>Cuidados com autenticação, validação e controle de acesso para reduzir a exposição a ataques comuns na web, com base em estudos de AppSec e OWASP Top 10.</p>
+          <span class="focus-label">APPSEC · OWASP TOP 10</span>
+        </article>
+        <article class="appsec-card">
+          <span class="detail-index" aria-hidden="true">03 /</span>
+          <h3>Versões & vulnerabilidades</h3>
+          <p>Análise de dependências, versões afetadas e correções de segurança; verificação de compatibilidade e regressões antes de mudanças.</p>
+          <a class="inline-link" href="#cursos">Conhecer minha formação <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="habilidades">
+      <p class="eyebrow">05 / FERRAMENTAS & FUNDAMENTOS</p>
+      <h2 class="section-title">Minha caixa de ferramentas<span class="accent">.</span></h2>
+      <p class="section-subtitle">
+        Conjunto de tecnologias e fundamentos presentes na formação, experiência prática e projetos publicados.
+      </p>
+
+      <div class="skills-list">
+        <div class="skill-item">Frontend: React, Angular, TypeScript, JavaScript, Vite, HTML, CSS e consumo de APIs</div>
+        <div class="skill-item">Backend: Node.js, Express, Python, FastAPI, APIs REST e integração de serviços</div>
+        <div class="skill-item">Banco de dados: PostgreSQL, MariaDB, MongoDB, SQL e integração com persistência de dados</div>
+        <div class="skill-item">Cache e consultas: Redis, consultas SQL, filtros e paginação em banco</div>
+        <div class="skill-item">Python: scripts, CLI, aplicações Streamlit e integração de ferramentas</div>
+        <div class="skill-item">Automação: scripts de triagem e tratamento preliminar de registros, Asyncio e ferramentas de linha de comando</div>
+        <div class="skill-item skill-appsec"><strong>AppSec:</strong> revisão e manutenção de código, proteção contra ataques web e atualização de versões para mitigar vulnerabilidades</div>
+        <div class="skill-item">Segurança: Wireshark, redes, firewall, defesa de rede e análise de ameaças</div>
+        <div class="skill-item">Qualidade e entrega: Git, Docker, Linux, testes funcionais e de regressão, documentação e apoio a usuários</div>
+      </div>
+    </section>
+
+    <section class="container education-section" id="formacao" aria-labelledby="education-title">
+      <p class="eyebrow">06 / FORMAÇÃO ACADÊMICA</p>
+      <div class="career-heading">
+        <h2 class="section-title" id="education-title">Formação federal.<br />Base para construir<span class="accent">.</span></h2>
+        <p class="section-subtitle">Formação técnica concluída no Instituto Federal do Pará e bacharelado em andamento na Universidade Federal Rural da Amazônia.</p>
+      </div>
+      <div class="education-grid">
+        <article class="education-card education-current">
+          <div class="education-top"><span class="degree-level">GRADUAÇÃO · BACHARELADO</span><span class="academic-status">Em andamento</span></div>
+          <div class="institution-monogram" aria-hidden="true">UFRA<span>UNIVERSIDADE FEDERAL</span></div>
+          <p class="institution-name">Universidade Federal Rural da Amazônia</p>
+          <h3>Bacharelado em<br />Sistemas de Informação</h3>
+          <p class="academic-period">Desde 2023 <span aria-hidden="true">/</span> Conclusão prevista: 2027</p>
+          <p class="academic-description">Formação superior em desenvolvimento de sistemas, engenharia de software, bancos de dados e redes, conectada à experiência prática em sistemas institucionais.</p>
+          
+        </article>
+        <article class="education-card">
+          <div class="education-top"><span class="degree-level">FORMAÇÃO TÉCNICA</span><span class="academic-status completed">Concluído</span></div>
+          <div class="institution-monogram" aria-hidden="true">IFPA<span>INSTITUTO FEDERAL</span></div>
+          <p class="institution-name">Instituto Federal do Pará</p>
+          <h3>Técnico em<br />Desenvolvimento de Sistemas</h3>
+          <p class="academic-period">2019–2023 <span aria-hidden="true">/</span> Formação concluída em 2023</p>
+          <p class="academic-description">Formação profissional em lógica de programação, desenvolvimento de software, sistemas web, bancos de dados e análise de requisitos.</p>
+          <div class="academic-foundation">
+            <span class="degree-level">FUNDAMENTOS QUE LEVO À PRÁTICA</span>
+            <p>Programação, construção de sistemas e compreensão de problemas para transformar necessidades em software.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="container courses-section" id="cursos" aria-labelledby="courses-title">
       <p class="eyebrow">07 / FORMAÇÃO COMPLEMENTAR</p>
       <h2 class="section-title" id="courses-title">Aprender faz parte<br />da jornada<span class="accent">.</span></h2>
@@ -442,8 +459,9 @@
     <section class="container contact" id="contato">
       <p class="eyebrow">08 / PRÓXIMA CONEXÃO</p>
       <h2 class="section-title">Vamos trocar<br /><span>uma ideia?</span></h2>
-      <p>Sobre desenvolvimento, AppSec, automação ou um próximo projeto. Vamos conversar pelo LinkedIn.</p>
+      <p>Conversas sobre desenvolvimento de software, segurança de aplicações, automação e oportunidades de trabalho.</p>
       <a href="https://www.linkedin.com/in/vinialves13/" class="btn primary" target="_blank" rel="noopener noreferrer">Conversar no LinkedIn <svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" /></svg></a>
+      <a href="https://github.com/ViniAlves13" class="btn secondary contact-github" target="_blank" rel="noopener noreferrer">Ver GitHub</a>
     </section>
   </main>
 
